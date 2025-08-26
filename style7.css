@@ -1,0 +1,199 @@
+:root {
+    --color-text-primary: #000000;
+    --color-button-bg: #160909;
+    --color-button-text: #ffe6e6;
+    --font-primary: 'Inria Serif', serif;
+    --font-secondary: 'Inter', sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-primary);
+    background-color: #f0f0f0; /* A light gray background to see the white container */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* CSS from section:project-detail */
+.project-container {
+        max-width: 1456px;
+        margin: 40px auto;
+        background-color: #ffffff;
+        box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+        position: relative;
+        overflow: hidden;
+        padding: 39px 49px 80px 107px;
+    }
+
+    .deco-ellipse-large {
+        position: absolute;
+        width: 308px;
+        height: 288px;
+        top: 806px;
+        left: 1222px;
+        z-index: 0;
+    }
+
+    .project-header {
+        display: flex;
+        justify-content: flex-end;
+        margin-bottom: 25px; /* Spacing from button bottom (1238+72=1310) to title top (1335) */
+        position: relative;
+        z-index: 2;
+    }
+
+    .back-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 228px;
+        height: 72px;
+        background-color: var(--color-button-bg);
+        color: var(--color-button-text);
+        font-family: var(--font-secondary);
+        font-size: 36px;
+        font-weight: 400;
+        border-radius: 50px;
+        text-decoration: none;
+        transition: opacity 0.3s;
+    }
+
+    .back-button:hover {
+        opacity: 0.8;
+    }
+
+    .project-content {
+        position: relative;
+        z-index: 1;
+    }
+
+    .title-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 110px; /* 4169 - (3973 + 86) */
+        margin-left: 96px; /* 3973 - 3877 */
+    }
+
+    .deco-ellipse-small {
+        width: 86px;
+        height: 82px;
+        flex-shrink: 0;
+    }
+
+    .project-title {
+        font-size: 36px;
+        font-weight: 700;
+        color: var(--color-text-primary);
+        line-height: 1.2;
+        margin: 0;
+    }
+
+    .project-description {
+        font-size: 36px;
+        font-weight: 400;
+        color: var(--color-text-primary);
+        line-height: 1.2;
+        max-width: 1284px;
+        margin: 48px 0 0 0; /* Spacing from title text bottom to description top */
+    }
+
+    .project-description strong {
+        font-weight: 700;
+    }
+
+    .project-image-wrapper {
+        margin-top: 57px; /* 1716 - (1426 + 233) */
+        margin-left: 316px; /* 4193 - 3877 */
+    }
+
+    .project-image {
+        width: 496px;
+        height: 496px;
+        display: block;
+    }
+
+    /* Responsive Styles */
+    @media (max-width: 1400px) {
+        .project-container {
+            padding: 30px;
+        }
+        .title-wrapper {
+            margin-left: 0;
+            gap: 40px;
+        }
+        .project-image-wrapper {
+            margin-left: 10%;
+        }
+        .deco-ellipse-large {
+            /* Adjust position for smaller screens */
+            left: auto;
+            right: -100px;
+            top: auto;
+            bottom: -100px;
+        }
+    }
+
+    @media (max-width: 992px) {
+        .project-container {
+            margin: 20px;
+            padding: 20px;
+        }
+        .title-wrapper {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 20px;
+        }
+        .project-title,
+        .project-description {
+            font-size: 28px;
+        }
+        .back-button {
+            font-size: 24px;
+            width: 180px;
+            height: 60px;
+        }
+        .project-image-wrapper {
+            margin-left: 0;
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+        }
+        .project-image {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+        }
+    }
+
+    @media (max-width: 576px) {
+        .project-container {
+            margin: 0;
+            box-shadow: none;
+            padding: 20px 15px;
+        }
+        .project-header {
+            margin-bottom: 30px;
+        }
+        .back-button {
+            font-size: 18px;
+            width: 120px;
+            height: 48px;
+        }
+        .project-title,
+        .project-description {
+            font-size: 20px;
+        }
+        .project-description {
+            margin-top: 24px;
+        }
+        .deco-ellipse-small {
+            width: 60px;
+            height: auto;
+        }
+        .deco-ellipse-large {
+            display: none;
+        }
+    }

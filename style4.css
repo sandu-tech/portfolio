@@ -1,0 +1,291 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inria Serif', serif;
+  background-color: #e2e2e2;
+  color: #000000;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* CSS from section:skills */
+.skills-container {
+    max-width: 1456px;
+    min-height: 1554px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #e2e2e2;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+    position: relative;
+  }
+
+  .home-button {
+    position: absolute;
+    top: 47px;
+    right: 123px;
+    width: 228px;
+    height: 72px;
+    background-color: #160909;
+    border-radius: 50px;
+    color: #ffe6e6;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+  }
+
+  .content-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  .skill-item {
+    position: relative;
+    margin-bottom: 180px;
+  }
+  .skill-item:last-child {
+    margin-bottom: 0;
+  }
+
+  .skill-title-card {
+    background-color: #d9d9d9;
+    box-shadow: 8px 11px 13px 0px rgba(20, 157, 226, 0.25);
+    display: flex;
+    align-items: center;
+    padding: 20px 30px;
+    position: relative;
+  }
+
+  .star-icon {
+    margin-right: 20px;
+    width: 30px;
+    height: auto;
+  }
+
+  .skill-title {
+    color: #000000;
+    font-family: 'Inria Serif', serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  .skill-details {
+    color: #000000;
+    font-family: 'Inria Serif', serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 1.5;
+    margin-top: 20px;
+  }
+  .skill-details p {
+    margin: 0;
+  }
+
+  /* Desktop Layout - Mimicking Figma's absolute positions */
+  @media (min-width: 1200px) {
+    .content-wrapper {
+      margin-left: 123px;
+      margin-top: 146px;
+      max-width: 993px;
+    }
+    .skill-item {
+      position: absolute;
+      margin-bottom: 0;
+    }
+    .skill-title-card {
+      position: absolute;
+      padding: 0; /* Reset padding for absolute positioning of children */
+      display: block;
+      background-color: #d9d9d9;
+      box-shadow: 8px 11px 13px 0px rgba(20, 157, 226, 0.25);
+    }
+    .star-icon {
+      position: absolute;
+      margin-right: 0;
+    }
+    .skill-title {
+      position: absolute;
+    }
+    .skill-details {
+      position: absolute;
+      margin-top: 0;
+    }
+
+    /* Web Development */
+    .web-development .skill-title-card {
+      top: 0;
+      left: 325px;
+      width: 455px;
+      height: 80px;
+    }
+    .web-development .star-icon {
+      top: 29px;
+      left: 42px;
+      width: 30px;
+    }
+    .web-development .skill-title {
+      top: 26px;
+      left: 143px;
+    }
+    .web-development .skill-details {
+      top: 114px;
+      left: -3px;
+      width: 760px;
+    }
+
+    /* Backend */
+    .backend { top: 303px; }
+    .backend .skill-title-card {
+      top: 0;
+      left: 334px;
+      width: 437px;
+      height: 90px;
+    }
+    .backend .star-icon {
+      top: 31px;
+      left: 58px;
+      width: 29px;
+    }
+    .backend .skill-title {
+      top: 25px;
+      left: 92px;
+    }
+    .backend .skill-details {
+      top: 122px;
+      left: 0;
+      width: 517px;
+    }
+
+    /* Networking */
+    .networking { top: 583px; }
+    .networking .skill-title-card {
+      top: 0;
+      left: 336px;
+      width: 450px;
+      height: 92px;
+    }
+    .networking .star-icon {
+      top: 33px;
+      left: 51px;
+      width: 30px;
+    }
+    .networking .skill-title {
+      top: 28px;
+      left: 99px;
+    }
+    .networking .skill-details {
+      top: 129px;
+      left: -3px;
+      width: 1055px;
+    }
+
+    /* Programming */
+    .programming { top: 837px; }
+    .programming .skill-title-card {
+      top: 0;
+      left: 334px;
+      width: 450px;
+      height: 116px;
+    }
+    .programming .star-icon {
+      top: 42px;
+      left: 42px;
+      width: 30px;
+    }
+    .programming .skill-title {
+      top: 18px;
+      left: 160px;
+    }
+    .programming .skill-details {
+      top: 145px;
+      left: 0;
+      width: 613px;
+    }
+
+    /* Other Tools */
+    .other-tools { top: 1078px; }
+    .other-tools .skill-title-card {
+      top: 0;
+      left: 325px;
+      width: 450px;
+      height: 93px;
+    }
+    .other-tools .star-icon {
+      top: 36px;
+      left: 40px;
+      width: 34px;
+    }
+    .other-tools .skill-title {
+      top: 30px;
+      left: 165px;
+    }
+    .other-tools .skill-details {
+      top: 132px;
+      left: -3px;
+      width: 541px;
+    }
+  }
+
+  /* Tablet & Mobile Layout */
+  @media (max-width: 1199px) {
+    .skills-container {
+      padding: 20px;
+      min-height: auto;
+    }
+    .home-button {
+      position: relative;
+      top: auto;
+      right: auto;
+      float: right;
+      margin-bottom: 20px;
+      width: 180px;
+      height: 60px;
+      font-size: 28px;
+    }
+    .content-wrapper {
+      clear: both;
+    }
+    .skill-item {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin-bottom: 60px;
+    }
+    .skill-title-card {
+      order: 1;
+      margin-bottom: 20px;
+      width: auto;
+      max-width: 100%;
+    }
+    .skill-details {
+      order: 2;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .home-button {
+      float: none;
+      margin: 0 auto 30px auto;
+      display: flex;
+    }
+    .skill-title {
+      font-size: 28px;
+    }
+    .skill-details {
+      font-size: 20px;
+    }
+  }

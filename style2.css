@@ -1,0 +1,265 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #337e99;
+  font-family: 'Inika', serif;
+  color: #000000;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* CSS from section:hero */
+.hero-container {
+    max-width: 1454px;
+    min-height: 994px;
+    margin: 2rem auto;
+    background: linear-gradient(180deg, #c6dee6 7.69%, #337e99 88.46%);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .background-assets {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+  }
+
+  .background-assets img {
+    position: absolute;
+  }
+
+  .ellipse-1 {
+    top: -65px;
+    left: -66px;
+    width: 222px;
+    height: 232px;
+  }
+
+  .ellipse-2 {
+    top: 101px;
+    left: 996px;
+    width: 257px;
+    height: 250px;
+  }
+
+  .ellipse-3 {
+    top: 370px;
+    left: 526px;
+    width: 240px;
+    height: 218px;
+  }
+
+  .ellipse-4 {
+    top: 372px;
+    left: 1141px;
+    width: 183px;
+    height: 186px;
+  }
+
+  .ellipse-5 {
+    top: 534px;
+    left: 985px;
+    width: 445px;
+    height: 460px;
+  }
+
+  .portrait-image {
+    top: 438px;
+    left: 1010px;
+    width: 586px;
+    height: 586px;
+    object-fit: cover;
+  }
+
+  .content-wrapper {
+    position: relative;
+    z-index: 1;
+    padding: 35px 31px 40px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .hero-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .name-heading {
+    margin: 0;
+    font-family: 'Island Moments', cursive;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 1.15;
+    color: #000000;
+  }
+
+  .home-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 228px;
+    height: 72px;
+    background-color: #160909;
+    border-radius: 50px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 36px;
+    color: #ffe6e6;
+    margin-top: 12px;
+  }
+
+  .hero-main {
+    margin-top: 32px;
+    max-width: 1116px;
+  }
+
+  .bio {
+    margin: 0;
+    font-family: 'Inika', serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.3;
+    color: #000000;
+  }
+
+  .actions-container {
+    margin-top: 46px;
+  }
+
+  .social-section {
+    margin-bottom: 40px;
+  }
+
+  .social-title {
+    margin: 0 0 13px 0;
+    font-family: 'Inria Serif', serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.2;
+    color: #ffffff;
+  }
+
+  .social-icons {
+    width: 176px;
+    height: auto;
+    display: block;
+  }
+
+  .project-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 282px;
+    height: 76px;
+    background-color: #b0e5e7;
+    border-radius: 50px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 32px;
+    color: #000000;
+  }
+
+  @media (max-width: 1200px) {
+    .hero-main {
+      max-width: 55%;
+    }
+    .portrait-image {
+      left: auto;
+      right: -50px;
+      width: 500px;
+      height: 500px;
+    }
+    .ellipse-5 {
+      left: auto;
+      right: 0;
+    }
+  }
+
+  @media (max-width: 992px) {
+    .hero-container {
+      min-height: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    .content-wrapper {
+      padding: 20px;
+    }
+    .hero-header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .home-button {
+      align-self: flex-end;
+    }
+    .hero-main {
+      max-width: 100%;
+      margin-top: 40px;
+    }
+    .background-assets {
+     position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+    .portrait-image {
+      bottom: 0;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 400px;
+      height: 400px;
+    }
+    .ellipse-1, .ellipse-2, .ellipse-3, .ellipse-4 {
+      display: none;
+    }
+    .ellipse-5 {
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      right: auto;
+    }
+    .content-wrapper {
+      order: 1;
+    }
+  }
+
+  @media (max-width: 576px) {
+    .name-heading {
+      font-size: 48px;
+    }
+    .home-button {
+      width: 180px;
+      height: 60px;
+      font-size: 28px;
+    }
+    .bio {
+      font-size: 18px;
+    }
+    .project-button {
+      width: 100%;
+      font-size: 28px;
+    }
+    .background-assets {
+      height: 350px;
+    }
+    .portrait-image {
+      width: 300px;
+      height: 300px;
+    }
+  }

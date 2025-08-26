@@ -1,0 +1,274 @@
+:root {
+  --bg-color: #e2e2e2;
+  --text-color-dark: #000000;
+  --card-bg-color: #d9d9d9;
+  --cta-color: #3dd3e4;
+  --button-bg-color: #160909;
+  --button-text-color: #ffe6e6;
+  --icon-color-1: #77cbd1;
+  --icon-color-2: #72c5be;
+  --icon-color-3: #84c9cb;
+  --font-primary: 'Inria Serif', serif;
+  --font-secondary: 'Inter', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  font-family: var(--font-primary);
+  color: var(--text-color-dark);
+  overflow-x: hidden;
+}
+
+.page-wrapper {
+  max-width: 1456px;
+  margin: 0 auto;
+  padding: 40px;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .page-wrapper {
+    padding: 20px;
+  }
+}
+
+/* CSS from section:header */
+.site-header {
+    width: 100%;
+}
+.site-header .page-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-top: 39px; /* Based on Figma: -413y (button) vs -452y (frame) */
+    padding-bottom: 0;
+}
+.home-button {
+    display: inline-block;
+    background-color: var(--button-bg-color);
+    color: var(--button-text-color);
+    font-family: var(--font-secondary);
+    font-size: 36px;
+    font-weight: 400;
+    text-decoration: none;
+    padding: 9px 62px;
+    border-radius: 50px;
+    line-height: 1.2;
+    transition: transform 0.2s ease;
+}
+.home-button:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .home-button {
+        font-size: 24px;
+        padding: 8px 40px;
+    }
+}
+
+/* CSS from section:portfolio */
+#portfolio .page-wrapper {
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: 536px 1fr;
+    gap: 106px;
+    align-items: start;
+    margin-top: 34px; /* Based on Figma: -418y (card) vs -341y (title) */
+}
+
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 53px;
+}
+
+.project-card {
+    background-color: var(--card-bg-color);
+    box-shadow: 8px 11px 13px 0px rgba(20, 157, 226, 0.25);
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 44px;
+    min-height: 115px;
+}
+
+.project-icon-wrapper {
+    position: relative;
+    width: 86px;
+    height: 82px;
+    flex-shrink: 0;
+}
+
+.project-icon-bg, .star-icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.star-icon {
+    width: 34px;
+    height: 32px;
+    top: 23px;
+    left: 26px;
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+.star-1 { background-color: var(--icon-color-1); }
+.star-2 { background-color: var(--icon-color-2); }
+.star-3 { background-color: var(--icon-color-3); }
+
+.project-title {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.about-column {
+    display: flex;
+    flex-direction: column;
+}
+
+#about-heading {
+    font-size: 64px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0 0 44px 0;
+}
+
+.stats {
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+    padding-left: 63px; /* Based on Figma: 3453x vs 3390x */
+}
+
+.stat-item {
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0;
+}
+
+@media (max-width: 1200px) {
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+        text-align: center;
+    }
+    .project-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 20px;
+    }
+    .about-column {
+        align-items: center;
+    }
+    .stats {
+        padding-left: 0;
+        align-items: center;
+    }
+}
+
+@media (max-width: 768px) {
+    #about-heading {
+        font-size: 48px;
+    }
+    .stat-item {
+        font-size: 28px;
+    }
+    .project-title {
+        font-size: 20px;
+    }
+}
+
+/* CSS from section:contact */
+.contact-section {
+    position: relative;
+    text-align: center;
+    margin-top: 100px; /* Approximate spacing */
+}
+
+.contact-section .page-wrapper {
+    position: static;
+}
+
+.contact-content {
+    position: relative;
+    z-index: 1;
+}
+
+.contact-title {
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0 0 10px 0;
+}
+
+.contact-link {
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--cta-color);
+    text-decoration: none;
+    transition: text-shadow 0.2s ease;
+}
+
+.contact-link:hover {
+    text-shadow: 0 0 10px var(--cta-color);
+}
+
+.decorative-ellipse {
+    position: absolute;
+    right: 0;
+    bottom: -100px; /* Adjust to position correctly relative to the viewport/wrapper */
+    width: 308px;
+    height: 288px;
+    z-index: 0;
+}
+
+@media (max-width: 768px) {
+    .contact-section {
+        margin-top: 60px;
+        padding-bottom: 80px; /* Space for ellipse */
+    }
+    .contact-title {
+        font-size: 28px;
+    }
+    .contact-link {
+        font-size: 36px;
+    }
+    .decorative-ellipse {
+        width: 200px;
+        height: auto;
+        bottom: 0;
+        right: -20px;
+    }
+}

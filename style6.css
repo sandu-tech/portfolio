@@ -1,0 +1,190 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f0f0f0; /* A neutral background for the page */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* CSS from section:project-details */
+.project-container {
+    max-width: 1456px;
+    margin: 40px auto;
+    padding: 42px 94px;
+    background-color: #e2e2e2;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .deco-shape-1,
+  .deco-shape-2 {
+    position: absolute;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .deco-shape-1 {
+    width: 86px;
+    height: 82px;
+    top: 137px;
+    left: 250px;
+  }
+
+  .deco-shape-2 {
+    width: 308px;
+    height: 288px;
+    right: -100px; /* Positioned to overflow slightly as in design */
+    bottom: -80px;
+  }
+
+  .project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .project-title {
+    font-family: 'Inria Serif', serif;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 1.2;
+    color: #000000;
+    max-width: 598px;
+    margin: 0;
+    /* Spacing based on Figma coordinates (5286 - 4972) */
+    margin-left: 158px; 
+    margin-top: 61px; /* Spacing based on Figma coordinates (133 - 74) */
+  }
+
+  .back-button {
+    display: inline-block;
+    background-color: #160909;
+    color: #ffe6e6;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 36px;
+    text-decoration: none;
+    border-radius: 50px;
+    padding: 13px 57px;
+    flex-shrink: 0;
+    text-align: center;
+  }
+
+  .project-body {
+    position: relative;
+    z-index: 1;
+    margin-top: 46px; /* Spacing based on Figma coordinates (242 - (133 + 63)) */
+  }
+
+  .project-description {
+    font-family: 'Inter', sans-serif;
+    font-size: 36px;
+    line-height: 1.2;
+    color: #000000;
+    margin: 0 0 21px 0;
+    font-weight: 400;
+  }
+
+  .project-description strong {
+    font-weight: 700;
+  }
+
+  .image-wrapper {
+    /* Spacing based on Figma coordinates (5157 - 4972) */
+    margin-left: 185px; 
+  }
+
+  .project-screenshot {
+    max-width: 611px;
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Responsive Styles */
+  @media (max-width: 1400px) {
+    .project-container {
+      padding: 40px 5%;
+    }
+    .project-title {
+      margin-left: 10%;
+    }
+    .image-wrapper {
+      margin-left: 10%;
+    }
+    .deco-shape-1 {
+      left: 5%;
+    }
+    .deco-shape-2 {
+      right: -150px;
+    }
+  }
+
+  @media (max-width: 992px) {
+    .project-header {
+      flex-direction: column-reverse;
+      align-items: flex-start;
+      gap: 30px;
+    }
+    .back-button {
+      align-self: flex-end;
+    }
+    .project-title {
+      margin-left: 0;
+      margin-top: 0;
+      font-size: 32px;
+    }
+    .project-description {
+      font-size: 28px;
+    }
+    .image-wrapper {
+      margin-left: 0;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .project-container {
+      margin: 20px;
+      padding: 30px 20px;
+    }
+    .project-title {
+      font-size: 28px;
+    }
+    .back-button {
+      font-size: 24px;
+      padding: 10px 40px;
+    }
+    .project-description {
+      font-size: 20px;
+    }
+    .deco-shape-1 {
+      width: 60px;
+      top: 20px;
+      left: 20px;
+    }
+    .deco-shape-2 {
+      width: 200px;
+      right: -80px;
+      bottom: -50px;
+    }
+  }
+
+  @media (max-width: 480px) {
+     .project-header {
+      align-items: center;
+    }
+    .back-button {
+      align-self: center;
+      width: 100%;
+    }
+    .project-title {
+      text-align: center;
+    }
+  }

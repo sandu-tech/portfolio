@@ -1,0 +1,244 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(180deg, #c6dee6 7.69%, #337e99 88.46%);
+  color: #000000;
+  min-height: 100vh;
+}
+
+/* CSS from section:hero */
+.hero-section {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+        width: 100%;
+    }
+
+    .hero-container {
+        max-width: 1431px;
+        width: 100%;
+        position: relative;
+        aspect-ratio: 1431 / 1024;
+    }
+
+    .image-collage,
+    .content-wrapper {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .image-collage {
+        z-index: 1;
+    }
+
+    .content-wrapper {
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        padding-top: 3.4%; /* Approx 35px / 1024px */
+        padding-left: 2.1%; /* Approx 31px / 1431px */
+    }
+    
+    .image-collage img {
+        position: absolute;
+    }
+
+    .deco-ellipse-1 { /* 2:56 */
+        top: -6.3%; left: -4.6%; width: 15.5%; height: 22.6%;
+    }
+    .deco-ellipse-2 { /* 2:55 */
+        top: 36.1%; left: 36.7%; width: 16.7%; height: 21.2%;
+    }
+    .deco-ellipse-3 { /* 33:8 */
+        top: 9.8%; left: 69.6%; width: 17.9%; height: 24.4%;
+    }
+    .deco-ellipse-4 { /* 33:9 */
+        top: 36.3%; left: 79.7%; width: 12.8%; height: 18.1%;
+    }
+    .deco-ellipse-5 { /* 33:10 */
+        top: 52.1%; left: 68.8%; width: 31.1%; height: 44.9%;
+    }
+    .portrait-image { /* 33:11 */
+        top: 30.4%; left: 60.5%; width: 51.6%; height: 72.1%;
+        object-fit: contain;
+    }
+
+    .brand-name {
+        font-family: 'Island Moments', cursive;
+        font-size: 64px;
+        font-weight: 400;
+        margin: 0;
+        line-height: 1.15;
+    }
+
+    .main-heading {
+        font-family: 'Inria Serif', serif;
+        font-size: 64px;
+        font-weight: 400;
+        margin: 0;
+        margin-top: 6.8%; /* Approx 70px */
+    }
+
+    .sub-heading {
+        font-family: 'Instrument Serif', serif;
+        font-size: 36px;
+        font-weight: 400;
+        color: #091218;
+        margin: 0;
+        margin-top: 1.5%; /* Approx 15px */
+        line-height: 1.3;
+        max-width: 60%;
+    }
+    .sub-heading i {
+        font-style: italic;
+    }
+
+    .description {
+        font-family: 'Inika', serif;
+        font-size: 36px;
+        font-weight: 400;
+        line-height: 1.3;
+        margin: 0;
+        margin-top: 7.5%; /* Approx 77px */
+        max-width: 61%;
+    }
+
+    .button-group {
+        margin-top: 2.5%; /* Approx 25px */
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #b0e5e7;
+        border-radius: 50px;
+        padding: 18px 40px;
+        font-family: 'Inter', sans-serif;
+        font-size: 32px;
+        font-weight: 400;
+        color: #000000;
+        text-decoration: none;
+        text-align: center;
+        border: none;
+        cursor: pointer;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    
+    .contact-btn {
+        margin-bottom: 16px;
+    }
+
+    .button-group .btn:not(.contact-btn) {
+        margin-top: 100px; /* Spacing between contact and other buttons */
+    }
+    
+    /* Responsive Styles */
+    @media (max-width: 1200px) {
+        .sub-heading, .description {
+            max-width: 80%;
+        }
+        .portrait-image {
+            left: 55%;
+            width: 50%;
+        }
+        .deco-ellipse-5 {
+            left: 60%;
+        }
+    }
+
+    @media (max-width: 992px) {
+        .hero-section {
+            padding: 2rem 1rem;
+        }
+        .hero-container {
+            position: static;
+            aspect-ratio: auto;
+            height: auto;
+        }
+        .image-collage, .content-wrapper {
+            position: static;
+            width: auto;
+            height: auto;
+        }
+        .content-wrapper {
+            padding: 0;
+            text-align: center;
+            align-items: center;
+        }
+        .image-collage {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 2rem;
+            min-height: 400px;
+            position: relative;
+        }
+        .image-collage img {
+            position: absolute;
+        }
+        .portrait-image {
+            position: relative;
+            width: 60%;
+            max-width: 350px;
+            height: auto;
+            top: auto; left: auto;
+            z-index: 5;
+        }
+        .deco-ellipse-1, .deco-ellipse-3, .deco-ellipse-4 { display: none; }
+        .deco-ellipse-2 { top: 0; left: 10%; width: 40%; }
+        .deco-ellipse-5 { top: 20%; left: 50%; width: 50%; }
+
+        .main-heading, .brand-name, .sub-heading, .description {
+            font-size: calc(24px + 2vw);
+            max-width: 90%;
+        }
+        .description {
+            font-size: calc(16px + 1vw);
+        }
+        .sub-heading {
+            font-size: calc(18px + 1vw);
+        }
+        .button-group {
+            flex-direction: column;
+            width: 100%;
+            margin-top: 2rem;
+        }
+        .button-group .btn {
+            width: 80%;
+            max-width: 300px;
+            font-size: 24px;
+            padding: 15px;
+        }
+        .button-group .btn:not(.contact-btn) {
+            margin-top: 0;
+        }
+    }
+
+    @media (max-width: 576px) {
+        .main-heading { font-size: 36px; }
+        .brand-name { font-size: 36px; }
+        .sub-heading { font-size: 18px; }
+        .description { font-size: 16px; }
+        .btn { font-size: 18px; }
+        .image-collage { min-height: 300px; }
+        .portrait-image { width: 70%; }
+    }
